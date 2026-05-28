@@ -1,0 +1,9 @@
+# Word temp files
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Remember logs
+.remember/
